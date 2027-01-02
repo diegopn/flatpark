@@ -18,6 +18,35 @@ catalog:
   upstream_approved: true
   upstream_issues: https://github.com/diegopn/potoo-ide/issues
   tags: [Programming, Education, Algorithms, Pseudocode, Portugol, Debugging]
+  tested:
+    version: "0.5.0"
+    date: 2027-01-02
+    on: [Linux x86_64 (virtual X11), Linux aarch64 (QEMU)]
+    results:
+      - feature: {en: Launch and program execution}
+        result: works
+        note: {en: "Ran on x86_64 and on aarch64 under QEMU."}
+      - feature: {en: Step debugging and variable inspection}
+        result: works
+        note: {en: "On x86_64, stepping through a Studio program showed contador = 2."}
+      - feature: {en: Invalid program diagnostics}
+        result: works
+        note: {en: "On x86_64, an undeclared variable was highlighted and reported in Problems."}
+      - feature: {en: AP CSP robot simulator}
+        result: works
+        note: {en: "On x86_64, the robot moved from line 5, column 1 to line 1, column 5 and faced east."}
+      - feature: {en: Project persistence}
+        result: works
+        note: {en: "Project data survived an application restart on both architectures."}
+      - feature: {en: File and folder selection}
+        result: works
+        note: {en: "The desktop portal selected a file and a folder on both architectures."}
+      - feature: {en: Fonts and icons}
+        result: works
+        note: {en: "File access monitoring observed all three bundled fonts and 23 action SVGs on both architectures."}
+      - feature: {en: HTTP requests and audio}
+        result: works
+        note: {en: "Both architectures reached a local HTTP server and played a 440 Hz signal through a virtual audio sink."}
 update:
   command: ./resolve-update.sh
 policy:
